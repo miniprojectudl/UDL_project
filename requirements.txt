@@ -1,0 +1,12 @@
+# This file may be used to create an environment using:
+# $ conda create --name <env> --file <this file>
+# platform: linux-64
+_libgcc_mutex=0.1=main
+_openmp_mutex=5.1=1_gnu
+matplotlib=3.9.4=pypi_0
+matplotlib-inline=0.1.7=pyhd8ed1ab_1
+python=3.9.25=h0dcde21_1
+torch=2.8.0=pypi_0
+torchvision=0.23.0=pypi_0
+tqdm=4.67.1=pypi_0
+scikit-learn=1.6.1
